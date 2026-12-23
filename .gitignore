@@ -1,0 +1,42 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+TestResults/
+packages/
+*.nupkg
+.vscode/
+.idea/
+
+## Секреты и локальные настройки
+appsettings.json
+App.local.config
+config.json
+hh_session.json
+*.env
+.env
+.env.*
+service.json
+
+## Логи и отладка
+*.log
+*_debug.html
+logs/
+
+## Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+## Прочее
+.DS_Store
+Thumbs.db

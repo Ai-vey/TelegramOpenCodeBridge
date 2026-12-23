@@ -1,0 +1,19 @@
+{
+  "_comment": "Скопируйте этот файл в config.json и заполните telegram_token.",
+
+  "telegram_token": "123456789:AAxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+
+  "opencode_url": "",
+  "opencode_password": "",
+
+  "proxy": "http://127.0.0.1:10808",
+
+  "session_id": "",
+
+  "allowed_users": [],
+
+  "wait_timeout": 600,
+  "poll_interval": 2,
+
+  "message_prefix": "[Telegram · {user}] {text}"
+}
